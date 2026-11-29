@@ -1,6 +1,6 @@
 package br.ufpb.dcx.laurindo.cleyton.Atividade12;
 
-public abstract class Conta {
+public abstract class Conta{
 
     private String cpfTitular;
     private String numeroConta;

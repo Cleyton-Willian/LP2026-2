@@ -1,6 +1,7 @@
 package br.ufpb.dcx.laurindo.cleyton.Atividade12;
 
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.LinkedList;
 
@@ -57,16 +58,28 @@ public class BancoList implements SistemaBanco {
 
     }
 
+    //Questão 2
     @Override
     public List<Conta> pesquisarContasDoCliente(String cpfCliente) {
-        // TODO: IMPLEMENTAR
-        return null;// Implementar
+        List<Conta> contasCliente = new ArrayList<>();
+        for (Conta c: this.contas){
+            if(c.getCpfTitular().equals(cpfCliente)){
+                contasCliente.add(c);
+            }
+        }
+        return contasCliente;
     }
 
+    //Questão 1
     @Override
     public double consultarSaldoDisponivelDeConta(String numConta, String numAgencia) {
-        // TODO: Implementar
-        return 0.0;
+        double saldo = 0;
+        for (Conta c : this.contas) {
+            if(c.getNumeroAgencia().equals(numAgencia)&&c.getNumeroConta().equals(numConta)) {
+                saldo = c.getSaldoDisponivel();
+            }
+        }
+        return saldo;
     }// ...
 
     @Override

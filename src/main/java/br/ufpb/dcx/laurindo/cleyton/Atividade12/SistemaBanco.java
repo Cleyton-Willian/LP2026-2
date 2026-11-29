@@ -1,7 +1,5 @@
 package br.ufpb.dcx.laurindo.cleyton.Atividade12;
 
-import br.ufpb.dcx.laurindo.cleyton.Atividade7.dois.Conta;
-
 import java.util.List;
 
 public interface SistemaBanco {
