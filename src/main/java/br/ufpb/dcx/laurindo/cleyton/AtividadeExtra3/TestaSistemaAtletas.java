@@ -9,18 +9,13 @@ public class TestaSistemaAtletas {
 
         try {
             sistema.cadastrarAtleta("CX123", 20, new ArrayList<>());
-            sistema.cadastrarAtleta("CX123", 20, new ArrayList<>());
-        }catch(AtletaJaExisteException e){
-            System.out.println("O atleta já foi cadastrado/a");
+            sistema.cadastrarAtleta("CX555", 50, new ArrayList<>());
+        } catch(AtletaJaExisteException e){
+            System.out.println("Atleta já existe");
         }
+
         sistema.cadastrarTelefoneDeAtleta("CX123", new Telefone("83", "99998888", "Celular"));
         sistema.cadastrarTelefoneDeAtleta("CX123", new Telefone("83", "33335555", "Fixo"));
-
-        try {
-            sistema.cadastrarAtleta("CX555", 50, new ArrayList<>());
-        }catch(AtletaJaExisteException e){
-            System.out.println("O atleta já foi cadastrado/a");
-        }
 
         List<Atleta> listaAtletas = sistema.pesquisarAtletasComIdadeEntre(15, 20);
         for (Atleta a : listaAtletas) {
@@ -31,7 +26,7 @@ public class TestaSistemaAtletas {
         try {
             sistema.cadastrarAtleta("CX999", 45, new ArrayList<>());
         }catch(AtletaJaExisteException e){
-            System.out.println("O atleta já foi cadastrado/a");
+            System.out.println("Atleta já existe");
         }
         sistema.cadastrarTelefoneDeAtleta("CX999", new Telefone("83", "989999999", "Celular"));
 
