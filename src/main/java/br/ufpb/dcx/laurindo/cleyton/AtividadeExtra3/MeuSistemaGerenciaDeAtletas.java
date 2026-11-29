@@ -12,11 +12,11 @@ public class MeuSistemaGerenciaDeAtletas implements SistemaGerenciaDeAtletas {
     }
 
     @Override
-    public boolean cadastrarAtleta(String codigo, int idade, List<Telefone> telefones) {
+    public boolean cadastrarAtleta(String codigo, int idade, List<Telefone> telefones) throws AtletaJaExisteException {
         Atleta novoAtleta = new Atleta(codigo, idade, telefones);
         for(int k=0;k<atletas.size();k++){
             if(atletas.get(k).getCodigo().equals(codigo)){
-                return false;
+                throw new AtletaJaExisteException(codigo);
             }
         }
         atletas.add(novoAtleta);
