@@ -37,3 +37,5 @@ public class ProgramaBanco {
         System.out.println("Quantidade de contas do cliente: " + contasDoCliente.size());
     }
 }
+// https://www.udemy.com/course/java-curso-completo/?couponCode=CP261128G1
+// https://www.udemy.com/course/curso-de-javascript-moderno-do-basico-ao-avancado/?couponCode=CP261128G1
